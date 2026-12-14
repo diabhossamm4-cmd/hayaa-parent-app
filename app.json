@@ -1,0 +1,66 @@
+{
+  "expo": {
+    "name": "parent-hayaa-academy",
+    "slug": "parent-hayaa-academy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/image.png",
+    "scheme": "parent-hayaa-academy",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/image.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#407d99"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.parent-hayaa-academy"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/image.png",
+        "backgroundColor": "#407d99"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.diabhossamm4.HAYAAP"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/image.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/image.png",
+          "imageWidth": 150,
+          "resizeMode": "contain",
+          "backgroundColor": "#407d99"
+        }
+      ],
+      "expo-build-properties",
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/image.png",
+          "color": "#407d99",
+          "sounds": []
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "be078ec9-fe84-494e-ab8b-546f5e7f1bb3"
+      }
+    },
+    "owner": "diabhossamm4"
+  }
+}
