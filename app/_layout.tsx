@@ -5,7 +5,7 @@ import { SafeAreaProvider } from "react-native-safe-area-context";
 import { useEffect, useState } from "react";
 import { useFonts } from "expo-font";
 import * as SplashScreen from "expo-splash-screen";
-import { Modal, StatusBar, Text, TouchableOpacity, View } from "react-native";
+import { Modal, Platform, StatusBar, Text, TouchableOpacity, View } from "react-native";
 import { Provider } from "react-redux";
 import { PersistGate } from "redux-persist/integration/react";
 import { store, persistor } from "../src/store";
@@ -13,9 +13,14 @@ import { loadLanguage } from "../src/locales";
 import { useAppDispatch, useAppSelector } from "../src/store/hooks";
 import { loadUserFromStorage, selectIsAuthenticated, selectAuthLoading, getProfile } from "../src/store/slices/authSlice";
 import { registerFcmToken } from "../src/hooks/useFcmToken";
-import NetworkLogger, { startNetworkLogging } from "react-native-network-logger";
-
-startNetworkLogging();
+let NetworkLogger: React.ComponentType | null = null;
+if (Platform.OS !== "web") {
+  // react-native-network-logger relies on XHRInterceptor, which is unavailable on web/SSR
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const networkLogger = require("react-native-network-logger");
+  NetworkLogger = networkLogger.default;
+  networkLogger.startNetworkLogging();
+}
 
 SplashScreen.preventAutoHideAsync();
 
@@ -75,7 +80,7 @@ function RootLayoutNav() {
       {/* Network Logger Modal */}
       <Modal visible={showLogger} animationType="slide" onRequestClose={() => setShowLogger(false)}>
         <View className="mt-16" style={{ flex: 1 }}>
-          <NetworkLogger />
+          {NetworkLogger ? <NetworkLogger /> : null}
           <TouchableOpacity
             onPress={() => setShowLogger(false)}
             style={{ backgroundColor: '#EF4444', padding: 14, alignItems: 'center' }}
