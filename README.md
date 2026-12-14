@@ -31,13 +31,21 @@ Mobile application for parents at **Hayaa Academy**, built with **Expo**, **Reac
 
 ## Screenshots
 
-| Welcome | Login | Register |
-| :---: | :---: | :---: |
-| ![Welcome](docs/screenshots/welcome.png) | ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) |
+### Authentication & Onboarding
 
-| Forgot Password | Terms & Conditions |
-| :---: | :---: |
-| ![Forgot Password](docs/screenshots/forgot-password.png) | ![Terms & Conditions](docs/screenshots/terms.png) |
+| Welcome | Login | Register | Forgot Password | Terms & Conditions |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Welcome](docs/screenshots/welcome.png) | ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) | ![Forgot Password](docs/screenshots/forgot-password.png) | ![Terms & Conditions](docs/screenshots/terms.png) |
+
+### Parent App
+
+| Home | Drawer Menu | Session Requests |
+| :---: | :---: | :---: |
+| ![Home](docs/screenshots/home.png) | ![Drawer Menu](docs/screenshots/drawer.png) | ![Session Requests](docs/screenshots/sessions.png) |
+
+| Progress Tracking | Profile & Children | Notifications |
+| :---: | :---: | :---: |
+| ![Progress](docs/screenshots/progress.png) | ![Profile](docs/screenshots/profile.png) | ![Notifications](docs/screenshots/notifications.png) |
 
 ---
 
